@@ -1,5 +1,8 @@
 # React + Vite
 
+## Live Project
+🚀 **Live Demo**: [https://k-od-sgpa.vercel.app/](https://k-od-sgpa.vercel.app/)
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
